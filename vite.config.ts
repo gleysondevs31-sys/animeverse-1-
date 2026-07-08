@@ -5,6 +5,7 @@ export default defineConfig({
     host: true,
     port: 5173,
     allowedHosts: [
+      "animeverse-1-production.up.railway.app",
       'all' // aqui está o domínio que você recebeu no erro
     ]
   }
