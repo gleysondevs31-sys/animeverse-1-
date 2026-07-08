@@ -3,7 +3,7 @@ import { ThemeSettings } from './types';
 
 // Read API_BASE_URL from window.env injected by index.html or deployment process
 // Fallback to localhost for local development if not set.
-export const API_BASE_URL = (window as any).env?.REACT_APP_API_BASE_URL || 'https://back-api.orbital.host';
+export const API_BASE_URL = (window as any).env?.REACT_APP_API_BASE_URL || 'https://server-production-748a5.up.railway.app';
 
 export const APP_NAME = 'AnimeVerse';
 export const DEFAULT_PLACEHOLDER_IMAGE = 'https://picsum.photos/300/450?grayscale';
